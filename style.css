@@ -1,0 +1,90 @@
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+.kuisioner-awal {
+    margin: 15px 0;
+    padding-bottom: 20px;
+    background-color: #f4f7f6;
+    color: #333;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 0.8;
+}
+
+
+body {
+    font-family: 'Arial',sans-serif;
+    background-color: #f0fff4; 
+    margin: 0;
+    color: #333;
+    line-height: 1.5;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+h1, h2, h3, button {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+}
+
+img {
+    width: 150px;
+    height: 120px;
+    border-radius: 8px; 
+    align-items:baseline;  
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.container {
+    width: 100%;
+    max-width: 650px; 
+    background-color: #e8f5e9;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+#formDiagnosa {
+    border: 3px solid #ddd;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.gejala-grup1,.gejala-grup2,.gejala-grup3 {
+    margin-bottom: 20px;
+    padding: 10px;
+    background-color: #f9f9ff; 
+    border-radius: 6px;
+}
+
+.peringatan {
+    font-family: 'Poppins', Roboto, Lato;
+    font-size: 1.2rem;
+    color: #d32f2f;
+    font-weight: bold;
+    text-align: center;
+    line-height: 1.4;
+    
+}
+
+button {
+    display: block;
+    width: 80%;
+    padding: 10px;
+    margin-top: 15px;
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #45a049;
+}

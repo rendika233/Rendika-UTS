@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diagnosa Penyakit Kucing </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&family=Poppins:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <a href="kuisioner.html"> &larr; Menuju ke halaman kuisioner-awal</a>
+        <h1>Cek Kesehatan Kucing Kamu</h1>
+        <img src="kucing.jpeg">
+        <p>Centang gejala yang dialami pada kucing Anda</p>
+
+        <form id="formDiagnosa">
+            <div class="gejala-grup1">
+                <h3>Gejala Pada Pencernaan</h3>
+                <label><input type="checkbox" name="gejala" value="G01"> Lemas, dan Lesu</label>
+                <label><input type="checkbox" name="gejala" value="G02"> Tidak mau makan/minum</label>
+                <label><input type="checkbox" name="gejala" value="G03"> Muntah-muntah</label>
+                <label><input type="checkbox" name="gejala" value="G04"> Diare (mencret)</label>
+            </div>
+
+            <div class="gejala-grup2">
+                <h3>Gejala Pada Pernapasan & Mata</h3>
+                <label><input type="checkbox" name="gejala" value="G05"> Bersin-bersin dan hidung meler</label>
+                <label><input type="checkbox" name="gejala" value="G06"> Mata berair dan ada kotoran</label>
+                <label><input type="checkbox" name="gejala" value="G07"> Batuk atau sulit bernapas</label>
+            </div>
+
+            <div class="gejala-grup3">
+                <h3>Gejala Pada Kulit & Lainnya</h3>
+                <label><input type="checkbox" name="gejala" value="G08"> Sering menggaruk (gatal)</label>
+                <label><input type="checkbox" name="gejala" value="G09"> Area Pada kulit botak atau kemerahan</label>
+                <label><input type="checkbox" name="gejala" value="G10"> Pipis sedikit atau sering ke kotak pasir</label>
+            </div>
+
+        </form>
+
+        <div id="hasil-diagnosa">
+            <h2>Hasil Diagnosa Awal Anda</h2>
+            <p id="teks-hasil"></p>
+            <p class="peringatan">PENTING!!!: Hasil ini hanya perkiraan. Segera Bawa Ke Dokter jika mengalami gejala serius</p>
+        
+            <button type="button" onclick="diagnosa()"> Hasil Diagnosa Awal</button>
+        </div>
+
+            <script src="script.js"></script>    
+    </body>
+</html>
+
+
